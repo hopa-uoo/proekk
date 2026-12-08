@@ -1,0 +1,2 @@
+[functions.install-session]
+verify_jwt = false
